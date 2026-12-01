@@ -19,29 +19,11 @@
 [查看套餐与评测](https://eoht.net/serve/airport/xdm#stardream-vpn-plans)
 
 > [!NOTE]
-> **优惠码与适用条件**
->
 > **9 折**
 >
 > **优惠码：** `nmw888`
 >
 > **适用条件：** 适用套餐及与周期优惠叠加情况以结算页为准
->
-> ---
->
-> **8 折**
->
-> **优惠码：** `2happy80`
->
-> **适用条件：** 年付及以上；**年付小包不参与**；截至 2026 年 11 月 30 日，与周期优惠叠加情况以结算页为准
->
-> ---
->
-> **8.5 折**
->
-> **优惠码：** `2happy85`
->
-> **适用条件：** 年付以下；本次活动**年付小包不参与**；截至 2026 年 11 月 30 日，与周期优惠叠加情况以结算页为准
 >
 > [前往官网](https://eoht.net/serve/airport/xdm)
 
@@ -202,6 +184,21 @@
 > **适用条件：** 老客回馈续费优惠，限时 45 天；起止时间及是否需满足邀请条件，以官网活动说明和结算结果为准
 >
 > [前往官网](https://eoht.net/serve/airport/edgenova)
+
+<a id="coupon-spiritcat"></a>
+
+### 灵猫网络(SpiritCat)
+
+[查看套餐与评测](https://eoht.net/serve/airport/spiritcat#spiritcat-vpn-plans)
+
+> [!NOTE]
+> **9 折**
+>
+> **优惠码：** `lingmao`
+>
+> **适用条件：** 限新用户；**年付小包不支持**；其他条件以结算页为准
+>
+> [前往官网](https://eoht.net/serve/airport/spiritcat)
 
 <a id="coupon-kuaili"></a>
 
@@ -418,21 +415,6 @@
 >
 > [前往官网](https://eoht.net/serve/airport/u1s1)
 
-<a id="coupon-spiritcat"></a>
-
-### 灵猫网络(SpiritCat)
-
-[查看套餐与评测](https://eoht.net/serve/airport/spiritcat#spiritcat-vpn-plans)
-
-> [!NOTE]
-> **9 折**
->
-> **优惠码：** `lingmao`
->
-> **适用条件：** 限新用户；**年付小包不支持**；其他条件以结算页为准
->
-> [前往官网](https://eoht.net/serve/airport/spiritcat)
-
 <a id="coupon-liulianyun"></a>
 
 ### 榴莲云(LiuLianYun)
@@ -476,7 +458,7 @@
 >
 > **优惠码：** `HQ66`
 >
-> **适用条件：** 全场套餐；限量 2000 份，每人限用一次；不可兑换现金，不与其他优惠叠加；截至 2026 年 11 月 30 日，先到先得
+> **适用条件：** 全场套餐；限量 2000 份，先到先得，每人限用一次；不可兑换现金，不与其他优惠叠加
 >
 > ---
 >
@@ -753,7 +735,7 @@
 
 ### 年付小包都能使用优惠码吗？
 
-各机场规则不同。[Sogo云](https://eoht.net/serve/airport/sogo)排除月付小包与年付小包；[星岛梦](https://eoht.net/serve/airport/xdm)的双十一活动码 `2happy80`、`2happy85`，以及[二猫云](https://eoht.net/serve/airport/2mao)、[灵猫](https://eoht.net/serve/airport/spiritcat)的对应优惠也不支持年付小包。[有一说一](https://eoht.net/serve/airport/u1s1)与[飞为](https://eoht.net/serve/airport/firefly)排除 ¥96 年包，[神行云](https://eoht.net/serve/airport/shenxing)排除年付特惠，[唯兔云](https://eoht.net/serve/airport/weitu)排除公告所称 79 年付包，[无忧链接](https://eoht.net/serve/airport/wuyou)的 MINI 链接年付 ¥79 套餐也不支持对应优惠码。请按所选套餐核对对应优惠的条件。
+各机场规则不同。[Sogo云](https://eoht.net/serve/airport/sogo)排除月付小包与年付小包；[二猫云](https://eoht.net/serve/airport/2mao)、[灵猫](https://eoht.net/serve/airport/spiritcat)的对应优惠也不支持年付小包。[有一说一](https://eoht.net/serve/airport/u1s1)与[飞为](https://eoht.net/serve/airport/firefly)排除 ¥96 年包，[神行云](https://eoht.net/serve/airport/shenxing)排除年付特惠，[唯兔云](https://eoht.net/serve/airport/weitu)排除公告所称 79 年付包，[无忧链接](https://eoht.net/serve/airport/wuyou)的 MINI 链接年付 ¥79 套餐也不支持对应优惠码。请按所选套餐核对对应优惠的条件。
 
 <a id="coupon-renewal-upgrade-rules"></a>
 
