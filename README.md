@@ -1,8 +1,10 @@
 <a id="airport-coupon-guide"></a>
 
-# 2026年翻墙VPN机场优惠码汇总：专属折扣、新人优惠与使用条件
+# 2027年翻墙VPN机场优惠码汇总：专属折扣、新人优惠与使用条件
 
 购买机场套餐前，可以在本页查找对应的**优惠码、专属折扣和新人优惠**，并核对账户、付款周期与套餐限制。复制对应的优惠码，再到官网结算页填写；每组的“查看套餐与评测”可直接定位到该机场的套餐与优惠部分。
+
+收藏本页，下次可以直接从浏览器书签打开。
 
 [机场卡片汇总](https://github.com/vpnshow/airport-cards) · [机场评测与套餐汇总](https://github.com/vpnshow/airport-summary)
 
@@ -10,7 +12,7 @@
 
 ## 机场优惠码与适用条件
 
-年付套餐可在表列年付价上再使用符合条件的优惠码。先核对新人、首单、付款周期及年付小包限制。本站专属码和公开活动码分别列出，两张券能否同用按对应活动规则判断。
+符合条件的年付套餐可在表列年付价上再用优惠码。下方列出各码的已知限制。未注明适用套餐时，输入优惠码后查看订单是否显示折扣。专属码和公开活动码能否同用，按对应活动规则判断。
 
 <a id="coupon-xdm"></a>
 
@@ -82,7 +84,7 @@
 >
 > **优惠码：** `sx0077`
 >
-> **适用条件：** 新客下单，**年付特惠版不参与**，其他条件以结算页为准
+> **适用条件：** 新客下单，**年付特惠版不参与**
 
 <a id="coupon-sogo"></a>
 
@@ -95,7 +97,7 @@
 >
 > **优惠码：** `SOGO10000`
 >
-> **适用条件：** 新用户首次参与；**月付小包、年付小包不可用**；其他条件以结算页为准
+> **适用条件：** 新用户首次参与；**月付小包、年付小包不可用**
 
 <a id="coupon-2mao"></a>
 
@@ -108,7 +110,7 @@
 >
 > **优惠码：** `ermao888`
 >
-> **适用条件：** **年付小包不支持**；其他套餐以结算页为准
+> **适用条件：** **年付小包不支持**
 
 <a id="coupon-yuzhou"></a>
 
@@ -121,7 +123,7 @@
 >
 > **优惠码：** `YUZHOU553`
 >
-> **适用条件：** 限新用户，适用套餐以结算页为准
+> **适用条件：** 限新用户
 
 <a id="coupon-1fly"></a>
 
@@ -149,7 +151,7 @@
 >
 > **优惠码：** `eoht888`
 >
-> **适用条件：** 限时体验月付小包不参与优惠；其他套餐以结算页为准
+> **适用条件：** 限时体验月付小包不参与优惠
 >
 > ---
 >
@@ -178,7 +180,7 @@
 >
 > **优惠码：** `lingmao`
 >
-> **适用条件：** 限新用户；**年付小包不支持**；其他条件以结算页为准
+> **适用条件：** 限新用户；**年付小包不支持**
 
 <a id="coupon-kuaili"></a>
 
@@ -214,7 +216,7 @@
 >
 > **优惠码：** `mm88`
 >
-> **适用条件：** 限新用户，适用套餐以结算页为准
+> **适用条件：** 限新用户
 
 <a id="coupon-breeze"></a>
 
@@ -253,7 +255,7 @@
 >
 > **优惠码：** `AMM`
 >
-> **适用条件：** 限新人首次使用，适用套餐以结算页为准
+> **适用条件：** 限新人首次使用
 
 <a id="coupon-sujie"></a>
 
@@ -268,7 +270,7 @@
 >
 > **优惠码：** `sujie888`
 >
-> **适用条件：** 限新客首次体验，适用套餐以结算页为准
+> **适用条件：** 限新客首次体验
 >
 > ---
 >
@@ -315,7 +317,7 @@
 >
 > **优惠码：** `wuyou666`
 >
-> **适用条件：** 限新用户，**MINI 链接年付 ¥79 套餐不支持**；其他套餐以结算页为准
+> **适用条件：** 限新用户，**MINI 链接年付 ¥79 套餐不支持**
 
 <a id="coupon-laddercloud"></a>
 
@@ -328,7 +330,7 @@
 >
 > **优惠码：** `tiziyun`
 >
-> **适用条件：** 新人专享，适用套餐以结算页为准
+> **适用条件：** 新人专享
 
 <a id="coupon-9yun"></a>
 
@@ -340,8 +342,6 @@
 > **专属 8 折**
 >
 > **优惠码：** `eoht`
->
-> **适用条件：** 适用套餐以结算页为准
 
 <a id="coupon-baoyun"></a>
 
@@ -354,8 +354,6 @@
 >
 > **优惠码：** `eoht`
 >
-> **适用条件：** 适用套餐以结算页为准
-
 <a id="coupon-u1s1"></a>
 
 ### 有一说一(U1S1)
@@ -367,7 +365,7 @@
 >
 > **优惠码：** `U1S1`
 >
-> **适用条件：** 限新人；**¥96 年包不适用**；其他条件及实付金额以结算页为准
+> **适用条件：** 限新人；**¥96 年包不适用**
 
 <a id="coupon-liulianyun"></a>
 
@@ -393,8 +391,6 @@
 >
 > **优惠码：** `eoht`
 >
-> **适用条件：** 适用套餐及其他条件以结算页为准
-
 <a id="coupon-huanqiu"></a>
 
 ### 环球梯(HuanQiu)
@@ -451,11 +447,11 @@
 [前往官网](https://eoht.net/serve/airport/weitu) · [查看套餐与评测](https://eoht.net/serve/airport/weitu#weitu-vpn-plans)
 
 > [!NOTE]
-> **以结算页为准**
+> **新人首次优惠**
 >
 > **优惠码：** `rabbit`
 >
-> **适用条件：** 新人首次优惠；**79 年付包不支持**（本站列价 ¥79.90）；具体折扣与其他适用条件以结算页为准
+> **适用条件：** **79 年付包不参与**（本站列价 ¥79.90），折扣数值未注明
 
 <a id="coupon-quanqiuyun"></a>
 
@@ -490,7 +486,7 @@
 [前往官网](https://eoht.net/serve/airport/kexin) · [查看套餐与评测](https://eoht.net/serve/airport/kexin#kexin-vpn-plans)
 
 > [!NOTE]
-> **以结算页为准**
+> **新老用户优惠**
 >
 > **优惠码：** `kxy80`
 >
@@ -506,8 +502,6 @@
 > **专属 8 折**
 >
 > **优惠码：** `eoht`
->
-> **适用条件：** 适用套餐以结算页为准
 
 <a id="coupon-jinyun"></a>
 
@@ -520,8 +514,6 @@
 >
 > **优惠码：** `eoht`
 >
-> **适用条件：** 适用套餐以结算页为准
-
 <a id="coupon-miaomiao"></a>
 
 ### 秒秒云(MiaoMiao)
@@ -532,8 +524,6 @@
 > **专属 8 折**
 >
 > **优惠码：** `eoht`
->
-> **适用条件：** 适用套餐以结算页为准
 
 <a id="coupon-ssy"></a>
 
@@ -546,8 +536,6 @@
 >
 > **优惠码：** `eoht`
 >
-> **适用条件：** 适用套餐以结算页为准
-
 <a id="coupon-xiongmao"></a>
 
 ### 熊猫云(XiongMao)
@@ -558,8 +546,6 @@
 > **专属 8 折**
 >
 > **优惠码：** `eoht`
->
-> **适用条件：** 适用套餐以结算页为准
 
 <a id="coupon-jisu"></a>
 
@@ -571,8 +557,6 @@
 > **专属 8 折**
 >
 > **优惠码：** `eoht`
->
-> **适用条件：** 适用套餐以结算页为准
 
 <a id="coupon-andy"></a>
 
@@ -585,8 +569,6 @@
 >
 > **优惠码：** `eoht`
 >
-> **适用条件：** 适用套餐及其他条件以结算页为准
-
 <a id="airports-without-listed-coupons"></a>
 
 ## 暂未收录优惠码的机场
@@ -599,7 +581,6 @@
 
 [前往官网](https://eoht.net/serve/airport/keda) · [查看套餐与评测](https://eoht.net/serve/airport/keda#keda-vpn-plans)
 
-暂未收录优惠码，可前往官网查看当前套餐活动。
 
 <a id="coupon-yinxingren"></a>
 
@@ -607,15 +588,12 @@
 
 [前往官网](https://eoht.net/serve/airport/yinxingren) · [查看套餐与评测](https://eoht.net/serve/airport/yinxingren#yinxingren-vpn-plans)
 
-暂未收录优惠码，可前往官网查看当前套餐活动。
-
 <a id="coupon-yuntu"></a>
 
 ### 云图机场(YunTu)
 
 [前往官网](https://eoht.net/serve/airport/yuntu) · [查看套餐与评测](https://eoht.net/serve/airport/yuntu#yuntu-vpn-plans)
 
-暂未收录优惠码，可前往官网查看当前套餐活动。
 
 <a id="coupon-yinyun"></a>
 
@@ -623,17 +601,15 @@
 
 [前往官网](https://eoht.net/serve/airport/yinyun) · [查看套餐与评测](https://eoht.net/serve/airport/yinyun#yinyun-vpn-plans)
 
-暂未收录优惠码，可前往官网查看当前套餐活动。
-
 <a id="how-to-use-airport-coupons"></a>
 
 ## 机场优惠码怎么用？
 
 1. 先查看适用条件，确认新用户、首次购买、付款周期和套餐限制。
 2. 复制对应的优惠码，在对应官网选好套餐后，将优惠码粘贴到结算页。
-3. 确认折扣已生效，再核对付款总额与流量重置规则；年付折算月价不等于单月付款金额。
+3. 付款前确认优惠金额和实付总额。
 
-有付款周期限制的优惠码，需核对所选套餐是否满足条件；[微风网络](https://eoht.net/serve/airport/breeze)的 `weifeng90` 对应 **7 折**。[可信云](https://eoht.net/serve/airport/kexin)的 `kxy80` 暂无明确折扣数字，输入后以结算页显示的优惠为准。
+[微风网络](https://eoht.net/serve/airport/breeze)的 `weifeng90` 享 **7 折**。[可信云](https://eoht.net/serve/airport/kexin)的 `kxy80` 未标明折扣数值，输入后可查看减免金额。
 
 <a id="airport-coupon-faq"></a>
 
@@ -649,7 +625,7 @@
 
 ### 年付小包都能使用优惠码吗？
 
-各机场规则不同。[Sogo云](https://eoht.net/serve/airport/sogo)排除月付小包与年付小包；[二猫云](https://eoht.net/serve/airport/2mao)、[灵猫](https://eoht.net/serve/airport/spiritcat)的对应优惠也不支持年付小包。[有一说一](https://eoht.net/serve/airport/u1s1)与[飞为](https://eoht.net/serve/airport/firefly)排除 ¥96 年包，[神行云](https://eoht.net/serve/airport/shenxing)排除年付特惠，[唯兔云](https://eoht.net/serve/airport/weitu)排除公告所称 79 年付包，[无忧链接](https://eoht.net/serve/airport/wuyou)的 MINI 链接年付 ¥79 套餐也不支持对应优惠码。请按所选套餐核对对应优惠的条件。
+各机场规则不同。[Sogo云](https://eoht.net/serve/airport/sogo)排除月付小包与年付小包；[二猫云](https://eoht.net/serve/airport/2mao)、[灵猫](https://eoht.net/serve/airport/spiritcat)的对应优惠也不支持年付小包。[有一说一](https://eoht.net/serve/airport/u1s1)与[飞为](https://eoht.net/serve/airport/firefly)排除 ¥96 年包，[神行云](https://eoht.net/serve/airport/shenxing)排除年付特惠，[唯兔云](https://eoht.net/serve/airport/weitu)排除公告所称 79 年付包，[无忧链接](https://eoht.net/serve/airport/wuyou)的 MINI 链接年付 ¥79 套餐也不支持对应优惠码。
 
 <a id="coupon-renewal-upgrade-rules"></a>
 
