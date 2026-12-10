@@ -67,7 +67,7 @@
 >
 > ---
 >
-> **7 折**
+> **8 折**
 >
 > **优惠码：** `yjx888`
 >
@@ -80,7 +80,7 @@
 [前往官网](https://eoht.net/serve/airport/shenxing) · [查看套餐与评测](https://eoht.net/serve/airport/shenxing#shenxing-vpn-plans)
 
 > [!NOTE]
-> **7 折**
+> **8 折**
 >
 > **优惠码：** `sx0077`
 >
@@ -119,11 +119,29 @@
 [前往官网](https://eoht.net/serve/airport/yuzhou) · [查看套餐与评测](https://eoht.net/serve/airport/yuzhou#yuzhou-vpn-plans)
 
 > [!NOTE]
-> **8 折**
+> **优惠码与适用条件**
+>
+> **新人 8 折**
 >
 > **优惠码：** `YUZHOU553`
 >
 > **适用条件：** 限新用户
+>
+> ---
+>
+> **老用户 9.5 折**
+>
+> **优惠码：** `yuzhouyun`
+>
+> **适用条件：** 老用户购买星云年付小包、星云年付尊享版、行星基础版（不限时）或恒星标准版（不限时）
+>
+> ---
+>
+> **老用户 9 折**
+>
+> **优惠码：** `yuzhou`
+>
+> **适用条件：** 老用户购买行星基础版、恒星标准版、星系专业版或寰宇旗舰版
 
 <a id="coupon-1fly"></a>
 
@@ -196,6 +214,22 @@
 > **优惠码：** `eoht66`
 >
 > **适用条件：** 全场套餐
+>
+> ---
+>
+> **新老用户 8 折**
+>
+> **优惠码：** `kl888`
+>
+> **适用条件：** 新老用户均可用，全场套餐参与
+>
+> ---
+>
+> **三年付 6 折**
+>
+> **优惠码：** `kuaili101`
+>
+> **适用条件：** 仅限三年付
 >
 > ---
 >
@@ -313,7 +347,7 @@
 [前往官网](https://eoht.net/serve/airport/wuyou) · [查看套餐与评测](https://eoht.net/serve/airport/wuyou#wuyou-vpn-plans)
 
 > [!NOTE]
-> **6.8 折**
+> **8 折**
 >
 > **优惠码：** `wuyou666`
 >
@@ -421,11 +455,9 @@
 [前往官网](https://eoht.net/serve/airport/lingdongyun) · [查看套餐与评测](https://eoht.net/serve/airport/lingdongyun#lingdongyun-vpn-plans)
 
 > [!NOTE]
-> **8 折（减免 20%）**
+> **专属 8 折**
 >
-> **优惠码：** `wsj888`
->
-> **适用条件：** 万圣节活动；**穿云、至尊私人定制不参与**，其他套餐享 8 折；具体活动期限以官网公告为准
+> **优惠码：** `ld888`
 
 <a id="coupon-sslar"></a>
 
